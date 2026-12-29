@@ -1,6 +1,11 @@
 {
-    "generation_epoch": 185,
-    "last_t": 1798485590,
-    "quantum_cid": "9de56a778b701332fbeb4cc4d713636f33769515d3899d77edca1da242f960f8b9af94b0dd99730edda765e05b3a8498f1d0b66821c6769a85670dc9b2f38845",
-    "status": "running"
+    "generation_epoch": 186,
+    "last_t": 1798504376,
+    "updated_utc": "2026-12-29 00:32 UTC",
+    "verdict": "🟡 RECONCILIATION_ACTION_NEEDED",
+    "atlas_health_score": 97.1,
+    "naming_violations_count": 0,
+    "metal_zero_padding_verified": true,
+    "quantum_cid": "39643f54c02a7223ae87078fa55dd8ab33d1b70fba88f3170dae88a0d327ced1ef7200d9301ff1f9374d1ef2e5a06ec0ea505d2fabd019d3d823dd5721e15903",
+    "status": "homeostasis_v2_active"
 }
