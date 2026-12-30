@@ -1,7 +1,7 @@
 # ⚖️ BODHI HOMEOSTASIS v2.0 — TRỌNG TÀI ĐỐI SOÁT TOÀN HẠM ĐỘI THỰC
 
-> **Hợp đồng:** `bodhi.homeostasis.v2` | **Kỷ nguyên:** `#190` | **Cập nhật:** `2026-12-30 07:25 UTC` | **Phán quyết:** **🟡 RECONCILIATION_ACTION_NEEDED**
-> **Chứng chỉ CID:** `d84fb768c06c86a497cad208...`
+> **Hợp đồng:** `bodhi.homeostasis.v2` | **Kỷ nguyên:** `#191` | **Cập nhật:** `2026-12-30 16:39 UTC` | **Phán quyết:** **🟡 RECONCILIATION_ACTION_NEEDED**
+> **Chứng chỉ CID:** `41c9b9b5e8efcc8ffad0e6b9...`
 
 ## 🔎 Kết Quả Đối Soát Chéo (`atlas` × `storage` × `metal`)
 
