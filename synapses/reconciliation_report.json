@@ -1,13 +1,13 @@
 {
     "schema": "bodhi.homeostasis.reconciliation.v2",
     "verdict": "🟡 RECONCILIATION_ACTION_NEEDED",
-    "atlas_epoch": 177,
+    "atlas_epoch": 178,
     "total_nodes_audited": 85,
-    "atlas_health_score": 94.2,
+    "atlas_health_score": 93.8,
     "high_water_mark": 100.0,
     "monotonic_diagonal_intact": false,
-    "ci_healthy_ratio": 100.0,
-    "failing_nodes_count": 0,
+    "ci_healthy_ratio": 98.8,
+    "failing_nodes_count": 1,
     "ghost_nodes_count": 1,
     "naming_registry_keywords": 61,
     "naming_violations": [],
@@ -22,9 +22,9 @@
         "thalamus"
     ],
     "metal_zero_padding_verified": true,
-    "metal_real_triplets": 473,
-    "epoch": 193,
-    "timestamp": 1798702151,
-    "updated_utc": "2026-12-31 07:29 UTC",
-    "quantum_cid": "47fd09bc824feb7a308f014ffaf88beda738b2131b8a7bbd5eba8c503013ae51c6b0614acdf65b5818b6709c01aae9704a74de126b7a854e5184e09d9bd2f970"
+    "metal_real_triplets": 472,
+    "epoch": 194,
+    "timestamp": 1798735774,
+    "updated_utc": "2026-12-31 16:49 UTC",
+    "quantum_cid": "4ae5933a25b6987d3cb993a195463e02c42eca644c40416c76080119a9ed0b42d428d36191f8167a71c24e43c61be28202ab351e15593d9d5f195a6f535d688e"
 }
