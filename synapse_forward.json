@@ -1,9 +1,9 @@
 {
     "contract": "bodhi.homeostasis.v2",
     "identity": "100048777766367/homeostasis",
-    "epoch": 199,
-    "timestamp": 1798890518,
-    "verdict": "🟢 EQUILIBRIUM_VERIFIED",
-    "atlas_health_score": 100.0,
-    "cid": "9259a6aca898b9ed9cdca483a573072d4c009347b69155cf2fe17d8769a29e6b6299d3d0585732d0373176393c312b873dadc0ffafce2d438cb4aa7872fbf1a9"
+    "epoch": 200,
+    "timestamp": 1798915623,
+    "verdict": "🟡 RECONCILIATION_ACTION_NEEDED",
+    "atlas_health_score": 96.7,
+    "cid": "9d481fe66217504c6503c3090094ba90c6739b69bca3c0d9acc49b8f653f187413bc3e8de7a1b171e8ffad7411918a57a886e1fce7d5e08d4b837780b01e640e"
 }
